@@ -1,0 +1,23 @@
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# AWS IoT certificates and private keys
+certs/
+*.pem
+*.key
+*.crt
+
+# Logs and generated telemetry
+logs/
+*.jsonl
+*.log
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
